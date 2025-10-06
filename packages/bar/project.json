@@ -1,0 +1,9 @@
+{
+  "root": "packages/bar",
+  "projectType": "library",
+  "targets": {
+    "test-bug": {
+      "executor": "nx:run-commands"
+    }
+  }
+}

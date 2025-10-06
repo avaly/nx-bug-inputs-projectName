@@ -10,20 +10,16 @@
     ],
     "sharedGlobals": []
   },
-  "plugins": [
-    {
-      "plugin": "@nx/js/typescript",
+  "targetDefaults": {
+    "test-bug": {
+      "inputs": [
+        "production",
+        "^production",
+        "{workspaceRoot}/deploy/{projectName}/*.yaml"
+      ],
       "options": {
-        "typecheck": {
-          "targetName": "typecheck"
-        },
-        "build": {
-          "targetName": "build",
-          "configName": "tsconfig.lib.json",
-          "buildDepsName": "build-deps",
-          "watchDepsName": "watch-deps"
-        }
+        "command": "echo 'Fake command'"
       }
     }
-  ]
+  }
 }
